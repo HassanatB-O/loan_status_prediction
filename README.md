@@ -5,14 +5,32 @@ This repository contains a Loan Status Prediction machine learning model built u
 
 The project demonstrates a complete ML workflow: data preprocessing, model training, evaluation, and prediction.
 
-Tech Stack
+<h2>Tech Stack</h2>
 
-Python
+<li>Python</li>
 
-Pandas – data manipulation
+<li>Pandas – data manipulation</li>
 
-NumPy – numerical operations
+<li>NumPy – numerical operations</li>
 
-Seaborn – exploratory data analysis & visualization
+<li>Seaborn – exploratory data analysis & visualization</li>
 
-Scikit-learn – model training & evaluation
+<li>Scikit-learn – model training & evaluation</li>
+
+<h2>Project Workflow</h2>
+
+<li>Load and explore the dataset</li>
+
+<li>Clean and preprocess data</li>
+
+<li>Split data into training and testing sets</li>
+
+<li>Train SVM classifier</li>
+
+<li>Evaluate model performance</li>
+
+<li>Make predictions</li>
+
+<h2>Results</h2>
+
+The trained SVM model achieves an accuracy score of 0.79 on the training data and 0.83 on th test data, showing good performance in predicting loan approval outcomes.
